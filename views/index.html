@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Hub | Lost & Found and Marketplace</title>
+    <script src="/js/auth-check.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/" class="logo"><span>Campus Hub</span></a>
+        <div class="nav-links"></div>
+    </nav>
+
+    <header class="container hero">
+        <h1>Campus Hub</h1>
+        <p>The central place for students to trade items and recover lost belongings.</p>
+        <div style="display: flex; gap: 15px; justify-content: center;">
+            <a href="/lost.html" class="button">Report Lost Item</a>
+            <a href="/market.html" class="button" style="background: rgba(255,255,255,0.1);">Sell Something</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2 class="section-title">Recently Found</h2>
+            <div id="lost-items-grid" class="items-grid"></div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Items for Sale</h2>
+            <div id="market-items-grid" class="items-grid"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Campus Hub.</p>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

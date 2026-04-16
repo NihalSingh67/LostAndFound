@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found - Campus Hub</title>
+    <script src="/js/auth-check.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo"><span>Campus Hub</span></a>
+        <div class="nav-links"></div>
+    </nav>
+
+    <main class="container">
+        
+        <div style="margin-bottom: 2rem;">
+            <button id="toggle-form-btn" class="button">Report a Found Item</button>
+        </div>
+
+        <section id="report" class="form-toggle-container">
+            <form id="report-lost-item-form" class="item-card" style="padding: 2rem; max-width: 600px;">
+                <h2 style="margin-bottom: 1rem;">Report a Found Item</h2>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label>Item Name</label>
+                    <input type="text" name="itemName" required style="width: 100%; padding: 8px; margin-top: 5px;">
+                </div>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label>Location Found</label>
+                    <input type="text" name="location" required style="width: 100%; padding: 8px; margin-top: 5px;">
+                </div>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label>Your Contact Info</label>
+                    <input type="text" name="contactInfo" required style="width: 100%; padding: 8px; margin-top: 5px;">
+                </div>
+
+                <div style="margin-bottom: 1rem;">
+                    <label>Description</label>
+                    <textarea name="description" rows="3" style="width: 100%; padding: 8px; margin-top: 5px;"></textarea>
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label>Upload Photo</label><br>
+                    <input type="file" name="itemPhoto" accept="image/*" style="margin-top: 5px;">
+                </div>
+                
+                <button type="submit" class="button">Submit Report</button>
+                <p id="form-message" style="margin-top: 10px;"></p>
+            </form>
+        </section>
+
+        <section style="margin-top: 3rem;">
+            <h2 class="section-title">Recently Found Items</h2>
+            <div id="lost-items-grid" class="items-grid">
+                <p style="color: var(--text-muted);">Loading items...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
